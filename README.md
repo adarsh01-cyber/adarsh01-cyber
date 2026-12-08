@@ -6,11 +6,9 @@ I’m a second-year B.Tech Computer Science and Engineering student at Dev Bhoom
 
 ## Selected projects
 
-| Project | What it shows |
-| --- | --- |
-| [WEST](https://github.com/iaaryans/WEST) · Developer, designer and maintainer | A collaborative Android music client built with Kotlin and Jetpack Compose. My merged work includes [synchronized listening rooms with Cloudflare Durable Objects](https://github.com/iaaryans/WEST/pull/32), [Audio Studio, Wrapped and Insights](https://github.com/iaaryans/WEST/pull/34), and [reliability and updater improvements](https://github.com/iaaryans/WEST/pull/31). The project builds on ViMusic. |
-| [Eclipse Nexus](https://github.com/adarsh01-cyber/eclipse-nexus) · Hackathon prototype | Land acquisition decision-support prototype with a Next.js map interface, FastAPI, PostGIS, local document OCR, and simulated parcel and intelligence data. |
-| [AI Nexus](https://github.com/adarsh01-cyber/ai-web-app) · Full-stack prototype | Next.js and FastAPI app with a local image-to-blueprint filter, chat and voice workflows, and optional web search. |
+- [WEST](https://github.com/iaaryans/WEST) · Developer, designer and maintainer. A collaborative Android music client built with Kotlin and Jetpack Compose. My merged work includes [synchronized listening rooms with Cloudflare Durable Objects](https://github.com/iaaryans/WEST/pull/32), [Audio Studio, Wrapped and Insights](https://github.com/iaaryans/WEST/pull/34), and [reliability and updater improvements](https://github.com/iaaryans/WEST/pull/31). The project builds on ViMusic.
+- [Eclipse Nexus](https://github.com/adarsh01-cyber/eclipse-nexus) · Hackathon prototype. Land acquisition decision-support prototype with a Next.js map interface, FastAPI, PostGIS, local document OCR, and simulated parcel and intelligence data.
+- [AI Nexus](https://github.com/adarsh01-cyber/ai-web-app) · Full-stack prototype. Next.js and FastAPI app with a local image-to-blueprint filter, chat and voice workflows, and optional web search.
 
 ## Engineering focus
 
