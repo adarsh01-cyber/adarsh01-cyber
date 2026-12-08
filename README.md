@@ -10,7 +10,7 @@ I’m a second-year B.Tech Computer Science and Engineering student at Dev Bhoom
 <td width="100%">
 <p><strong><a href="https://github.com/adarsh01-cyber/ai-web-app">AI Nexus</a></strong> · Full-stack prototype</p>
 <p>Chat, voice, and local image-to-blueprint conversion.</p>
-<p><strong>My contribution</strong> · Contributed the initial upload, co-authored interface work, and documented the architecture and local setup.<br>
+<p><strong>My contribution</strong> · Contributed the initial project upload, co-authored interface and presentation changes, and documented the application architecture, API routes, and local setup.<br>
 <strong>Stack</strong> · Next.js, TypeScript, FastAPI, Python</p>
 </td>
 </tr>
@@ -23,7 +23,7 @@ I’m a second-year B.Tech Computer Science and Engineering student at Dev Bhoom
 <td width="100%">
 <p><strong><a href="https://github.com/adarsh01-cyber/eclipse-nexus">Eclipse Nexus</a></strong> · Hackathon MVP</p>
 <p>Land-acquisition decision support with web maps, local OCR, and simulated parcel data.</p>
-<p><strong>My contribution</strong> · Contributed the initial application and setup documentation.<br>
+<p><strong>My contribution</strong> · Contributed the initial application and documented the architecture, local development setup, and the distinction between implemented OCR and simulated development data.<br>
 <strong>Stack</strong> · Next.js, FastAPI, PostGIS</p>
 </td>
 </tr>
