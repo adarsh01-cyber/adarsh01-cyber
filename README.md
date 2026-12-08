@@ -4,9 +4,44 @@ I’m a second-year B.Tech Computer Science and Engineering student at Dev Bhoom
 
 ## Selected projects
 
-- **[AI Nexus](https://github.com/adarsh01-cyber/ai-web-app)** · Full-stack prototype for chat, voice, and local image-to-blueprint conversion. I contributed the initial upload, co-authored interface work, and documented the architecture and local setup. Built with Next.js, TypeScript, FastAPI, and Python.
-- **[Eclipse Nexus](https://github.com/adarsh01-cyber/eclipse-nexus)** · Hackathon MVP for land-acquisition decision support. I contributed the initial application and setup documentation. Built with Next.js, FastAPI, and PostGIS, with local OCR and simulated parcel data.
-- **[WEST](https://github.com/iaaryans/WEST)** · Open-source Android music client. As a developer, designer, and maintainer, I contributed to synchronized listening, playback and interface improvements, and release engineering. Built with Kotlin and Jetpack Compose. [Contribution record](docs/west-contributions.md)
+<table width="100%">
+<tbody>
+<tr>
+<td width="100%">
+<p><strong><a href="https://github.com/adarsh01-cyber/ai-web-app">AI Nexus</a></strong> · Full-stack prototype</p>
+<p>Chat, voice, and local image-to-blueprint conversion.</p>
+<p><strong>My contribution</strong> · Contributed the initial upload, co-authored interface work, and documented the architecture and local setup.<br>
+<strong>Stack</strong> · Next.js, TypeScript, FastAPI, Python</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr>
+<td width="100%">
+<p><strong><a href="https://github.com/adarsh01-cyber/eclipse-nexus">Eclipse Nexus</a></strong> · Hackathon MVP</p>
+<p>Land-acquisition decision support with web maps, local OCR, and simulated parcel data.</p>
+<p><strong>My contribution</strong> · Contributed the initial application and setup documentation.<br>
+<strong>Stack</strong> · Next.js, FastAPI, PostGIS</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table width="100%">
+<tbody>
+<tr>
+<td width="100%">
+<p><strong><a href="https://github.com/iaaryans/WEST">WEST</a></strong> · Open-source Android app</p>
+<p>Music client with synchronized listening rooms.</p>
+<p><strong>My contribution</strong> · As a developer, designer, and maintainer, contributed to synchronized listening, playback, interface improvements, and release engineering.<br>
+<strong>Stack</strong> · Kotlin, Jetpack Compose · <a href="docs/west-contributions.md">Contribution record</a></p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Engineering
 
